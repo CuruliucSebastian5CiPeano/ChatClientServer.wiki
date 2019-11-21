@@ -1,1 +1,3 @@
-Welcome to the ChatClientServer wiki!
+# Descrizione del progetto
+In questo progetto, scritto in java, troviamo un programma che usa la struttura client-server e la teoria del protocollo usato, che costituisce il programma. Esso sfrutta il protocollo **UDP** per comunicare con il server e viceversa, con il client. 
+Nei prossimi Sottocapitoli ci saranno le istruzioni con immagini per usare i DatagramSocket, che abbiamo studiato e approfondito in classe, usando una classe in Java che ci permette di comunicare in rete con il protocollo **UDP**.
